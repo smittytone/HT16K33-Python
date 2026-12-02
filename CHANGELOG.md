@@ -1,6 +1,6 @@
 ## Release Notes
 
-- 4.3.1 *Unreleased*
+- 4.3.1 *2 December 2026*
     - Fix small bugs and inconsistencies.
     - Improve resilience.
     - Improve code readability.
